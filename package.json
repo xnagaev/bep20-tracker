@@ -1,0 +1,16 @@
+{
+  "name": "bep20-tracker",
+  "version": "1.0.0",
+  "description": "Track incoming BEP20 (USDT/USDC) transactions and save daily reports",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test src/*.test.js"
+  },
+  "keywords": ["bep20", "bsc", "usdt", "usdc", "tracker"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "17.2.3"
+  }
+}

@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Output / reports
+output/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor configs
+/.idea/
+/.vscode/
+*.iml
+
+# Build artifacts (if added later)
+dist/
